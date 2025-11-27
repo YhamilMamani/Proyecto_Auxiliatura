@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gimnasio PowerFit</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <h1 class="fade-in">Gimnasio PowerFit</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#precios">Planes</a>
+    <a href="#entrenadores">Entrenadores</a>
+    <a href="#galeria">Galería</a>
+    <a href="#form-inscripcion">Inscribirse</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <h2 class="fade-in">Transforma tu vida hoy</h2>
+  <p class="fade-in">Entrena con máquinas profesionales, entrenadores certificados y programas avanzados.</p>
+
+  <button class="btn glow" onclick="scrollToForm()">Inscribirme</button>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="nosotros" class="nosotros">
+  <h2>Sobre Nosotros</h2>
+  <p>Somos un gimnasio con más de 10 años de experiencia en el entrenamiento físico, 
+     dedicados a mejorar tu salud, tu cuerpo y tu bienestar mental. Contamos con más 
+     de 500 m² de máquinas y áreas especializadas.</p>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="servicios">
+  <h2>Servicios del Gimnasio</h2>
+
+  <div class="cards-container">
+
+    <div class="card">
+      <h3>Entrenamiento Personal</h3>
+      <p>Rutinas hechas para tu cuerpo, tu tiempo y tu objetivo.</p>
+    </div>
+
+    <div class="card">
+      <h3>Área de Pesas Profesional</h3>
+      <p>Barras olímpicas, mancuernas de 2kg a 50kg, máquinas premium.</p>
+    </div>
+
+    <div class="card">
+      <h3>Clases Grupales</h3>
+      <p>Zumba, Functional, HIIT, Cardio Extremo, GAP y más.</p>
+    </div>
+
+    <div class="card">
+      <h3>Nutrición</h3>
+      <p>Plan alimenticio para aumentar masa muscular o bajar grasa.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PLANES Y PRECIOS -->
+<section id="precios" class="precios">
+  <h2>Planes y Precios</h2>
+
+  <div class="precios-container">
+
+    <div class="precio-card">
+      <h3>Plan Básico</h3>
+      <p class="costo">120 Bs / mes</p>
+      <ul>
+        <li>Acceso completo al gimnasio</li>
+        <li>Pesas y máquinas</li>
+        <li>Vestidores</li>
+      </ul>
+      <button class="btn glow">Elegir</button>
+    </div>
+
+    <div class="precio-card destacado">
+      <h3>Plan Full</h3>
+      <p class="costo">180 Bs / mes</p>
+      <ul>
+        <li>Clases grupales ilimitadas</li>
+        <li>Plan de entrenamiento</li>
+        <li>Nutrición básica</li>
+      </ul>
+      <button class="btn glow">Elegir</button>
+    </div>
+
+    <div class="precio-card">
+      <h3>Plan Premium</h3>
+      <p class="costo">300 Bs / mes</p>
+      <ul>
+        <li>Entrenador personal</li>
+        <li>Nutrición avanzada</li>
+        <li>Seguimiento semanal</li>
+      </ul>
+      <button class="btn glow">Elegir</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ENTRENADORES -->
+<section id="entrenadores" class="entrenadores">
+  <h2>Nuestros Entrenadores</h2>
+
+  <div class="trainers-container">
+
+    <div class="trainer-card">
+      <img src="img/entrenadorH1.jpg" alt="">
+      <h3>Juan Carlos</h3>
+      <p>Entrenador certificado en musculación y fuerza.</p>
+    </div>
+
+    <div class="trainer-card">
+      <img src="img/entrenadorM.jpg" alt="">
+      <h3>María Fernanda</h3>
+      <p>Especialista en cardio, zumba y pérdida de peso.</p>
+    </div>
+
+    <div class="trainer-card">
+      <img src="img/entrenadorH2.jpg" alt="">
+      <h3>Andrés Quispe</h3>
+      <p>Preparador físico y coach de alto rendimiento.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria" class="galeria">
+  <h2>Galería del Gimnasio</h2>
+
+  <div class="galeria-container">
+    <img src="img/img1.webp">
+    <img src="img/img2.avif">
+    <img src="img/img3.jpg">
+    <img src="img/img4.jpg">
+  </div>
+</section>
+
+<!-- FORMULARIO -->
+<form id="form-inscripcion">
+  <h2>Inscríbete Aquí</h2>
+
+  <label>Nombre Completo:</label>
+  <input type="text" placeholder="Tu nombre">
+
+  <label>Correo Electrónico:</label>
+  <input type="email" placeholder="Tu correo">
+
+  <label>Mensaje:</label>
+  <textarea rows="4" placeholder="Escribe aquí tu consulta"></textarea>
+
+  <button class="form-btn glow-blue">Enviar</button>
+</form>
+
+<footer>
+  <p>© 2025 Gimnasio PowerFit - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  function scrollToForm() {
+    document.getElementById("form-inscripcion").scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+</script>
+
+</body>
+</html>
